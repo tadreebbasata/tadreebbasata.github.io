@@ -42,6 +42,9 @@ h2::after{content:"";display:block;width:56px;height:4px;background:var(--teal);
 .card .thumb{aspect-ratio:16/9;border-radius:10px;background:linear-gradient(135deg,#0f2a50,#0b1f3a);display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:700;margin-bottom:14px;border:1px dashed rgba(245,184,61,.5)}
 .card h3{font-size:1.05rem}
 .card p{opacity:.75;font-size:.92rem}
+.card-video{display:block}
+.card-video .shot{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:14px;background:#0f2a50;border:1px solid rgba(245,184,61,.45)}
+.card-video:hover .shot{border-color:var(--gold)}
 .about{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
 .avatar{width:110px;height:110px;border-radius:50%;background:linear-gradient(135deg,var(--teal),#0e8f82);color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:2.6rem;font-weight:800;flex:none;border:4px solid var(--gold)}
 footer{padding:30px 0;text-align:center;opacity:.6;font-size:.9rem;border-top:1px solid rgba(255,255,255,.08)}
@@ -58,8 +61,7 @@ footer{padding:30px 0;text-align:center;opacity:.6;font-size:.9rem;border-top:1p
     <span class="badge">تدريب · تطوير · مهارات</span>
     <h1>التدريب <span>ببساطة</span></h1>
     <p class="tag">تقنيات عملية للمدرب من أول تمرين</p>
-    <!-- لإضافة رابط القناة: غيّر href أدناه واحذف class="soon" وكلمة "قريبا" -->
-    <a id="yt" class="btn soon" href="#videos">قناة يوتيوب، قريبا</a>
+    <a id="yt" class="btn" href="https://www.youtube.com/@tadreebbasata" target="_blank" rel="noopener">قناة يوتيوب</a>
   </div>
   <div class="art"><svg viewBox="0 0 520 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مدرب يشرح أمام لوحة لمجموعة من المتدربين">
 <defs><linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3eef7"/></linearGradient></defs>
@@ -99,9 +101,12 @@ footer{padding:30px 0;text-align:center;opacity:.6;font-size:.9rem;border-top:1p
 
 <section id="videos"><div class="wrap">
   <h2>الفيديوهات</h2>
-  <p>أول الفيديوهات قريبا على يوتيوب.</p>
   <div class="grid">
-    <div class="card"><div class="thumb">قريبا</div><h3>الفيديو الأول</h3><p>سيظهر هنا فور نشره.</p></div>
+    <a class="card card-video" href="https://www.youtube.com/watch?v=BwB7yMIRM_M" target="_blank" rel="noopener">
+      <img class="shot" src="https://i.ytimg.com/vi/BwB7yMIRM_M/maxresdefault.jpg" alt="خمس أخطاء يقع فيها معظم المدربين" loading="lazy" width="1280" height="720">
+      <h3>خمس أخطاء يقع فيها معظم المدربين</h3>
+      <p>الحلقة الأولى · 8:35 دقيقة</p>
+    </a>
     <div class="card"><div class="thumb">قريبا</div><h3>الفيديو الثاني</h3><p>سيظهر هنا فور نشره.</p></div>
     <div class="card"><div class="thumb">قريبا</div><h3>الفيديو الثالث</h3><p>سيظهر هنا فور نشره.</p></div>
   </div>
